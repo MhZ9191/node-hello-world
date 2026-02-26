@@ -9,7 +9,8 @@
   "scripts": {
     "start": "node server.js",
     "watch": "node --watch server.js",
-    "argv": "node server.js hello",
+    "argv": "node server.js",
+    "argvLen": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   }
 }
